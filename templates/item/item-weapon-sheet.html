@@ -10,6 +10,20 @@
                     <option {{#if_eq data.skill 'firearms'}}selected{{/if_eq}} value="firearms">Firearms</option>
                     <option {{#if_eq data.skill 'melee_weapons'}}selected{{/if_eq}} value="melee_weapons">Melee Weapons</option>
                     <option {{#if_eq data.skill 'unarmed_combat'}}selected{{/if_eq}} value="unarmed_combat">Unarmed Combat</option>
+                    <option {{#if_eq data.skill 'heavy_weapons'}}selected{{/if_eq}} value="heavy_weapons">Heavy Weapons</option>
+                    <option {{#if_eq data.skill 'athletics'}}selected{{/if_eq}} value="athletics">Athletics</option>
+                    <option {{#if_eq data.skill 'demolitions'}}selected{{/if_eq}} value="demolitions">Demolitions</option>
+                    <option {{#if_eq data.skill 'artillery'}}selected{{/if_eq}} value="artillery">Artillery</option>
+                </select>
+              </div>
+              <div class="resource">
+                <label class="resource-label">Expense</label>
+                <select name="data.expense" >
+                    <option {{#if_eq data.expense 'Incidental'}}selected{{/if_eq}} value="Incidental">Incidental</option>
+                    <option {{#if_eq data.expense 'Standard'}}selected{{/if_eq}} value="Standard">Standard</option>
+                    <option {{#if_eq data.expense 'Unusual'}}selected{{/if_eq}} value="Unusual">Unusual</option>
+                    <option {{#if_eq data.expense 'Major'}}selected{{/if_eq}} value="Major">Major</option>
+                    <option {{#if_eq data.expense 'Extreme'}}selected{{/if_eq}} value="Extreme">Extreme</option>
                 </select>
               </div>
               <div class="resource">
@@ -19,6 +33,14 @@
               <div class="resource">
                 <label class="resource-label">Lethality %</label>
                 <input type="text" name="data.lethality" value="{{data.lethality}}" data-dtype="Number"/>
+              </div>
+              <div class="resource">
+                <label class="resource-label">Armor Piercing</label>
+                <input type="text" name="data.armorPiercing" value="{{data.armorPiercing}}" data-dtype="Number"/>
+              </div>
+              <div class="resource">
+                <label class="resource-label">Ammo</label>
+                <input type="text" name="data.ammo" value="{{data.ammo}}" data-dtype="Number"/>
               </div>
             </div>
         </div>
